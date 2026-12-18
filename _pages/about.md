@@ -57,7 +57,7 @@ redirect_from:
   <section id="news" class="news-section" aria-labelledby="news-heading">
     <h2 id="news-heading">Latest updates</h2>
     <div class="news-content">
-      <article class="news-item"><time datetime="2026-09-28">Sep 28, 2026</time><p><a href="https://arxiv.org/abs/2607.10206" target="_blank" rel="noopener noreferrer">Updated SL-FM preprint</a> on intervenable multimodal imitation.</p></article>
+      <article class="news-item"><time datetime="2026-12-17">Dec 17, 2026</time><p><strong>Selected papers accepted at ICLR 2027:</strong> <a href="#publication-starvla">StarVLA</a>, <a href="#publication-proprioceptive-state">proprioceptive state in VLAs</a>, <a href="#publication-streamego">StreamEgo</a>, and <a href="#publication-maad-vla">MAAD-VLA</a>.</p></article>
       <article class="news-item"><time datetime="2026-09-23">Sep 23, 2026</time><p><a href="https://arxiv.org/abs/2609.28811" target="_blank" rel="noopener noreferrer">DeltaWAM:</a> incremental visual memory for bimanual manipulation.</p></article>
       <article class="news-item"><time datetime="2026-08">Aug 2026</time><p>Joined MMLab, CUHK as a Postdoctoral Fellow.</p></article>
       <details class="news-archive"><summary>Earlier updates <span aria-hidden="true">＋</span></summary><div class="academic-prose">{% capture news %}{% include home/news-archive.md %}{% endcapture %}{{ news | markdownify }}</div></details>

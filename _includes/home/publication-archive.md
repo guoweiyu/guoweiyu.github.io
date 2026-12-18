@@ -66,8 +66,6 @@
 
 -    Wang, Haobo, Sun, Baoli, Zou, Anqi, Huang, Dongsheng, Lv, Zelin, Wang, Ning, Li, Rui, Zhou, Dongzhan, `Guo, Weiyu`, Wang, Zhihui, Ouyang, Wanli. "LabRobFail: A Benchmark for Robotic Failure Analysis in Chemical Self-driving Laboratory." arXiv preprint arXiv:2607.23704 (2026) [Paper](https://arxiv.org/abs/2607.23704)
 
--    Zhang, He, Sun, Ying, Chen, Ziyang, Luo, Qicheng, Zhao, Yiren, `Guo, Weiyu`, Li, Pengteng, Guo, Yandong, Xiong, Hui. "Source-Lifted Flow Matching for Intervenable Multimodal Imitation." arXiv:2607.10206v2 (2026). [Paper](https://arxiv.org/abs/2607.10206)
-
 -    Liu, Jiaxin, Xu, Xun, Zhang, Zhenhao, Wang, Hanqing, Chen, Ruiqi, Chang, Shi, `Guo, Weiyu`, Kneip, Laurent. "Event-VLA: Action-Conditioned Event Fusion for Robust Vision-Language-Action Model." arXiv preprint arXiv:2606.29384 (2026) [Paper](https://arxiv.org/abs/2606.29384)
 
 -    Chen, Ziyang, Wang, Shaoguang, `Guo, Weiyu`, Cai, Qianyi, Zhang, He, Li, Pengteng, Zhao, Yiren, Guo, Yandong. "PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models." arXiv preprint arXiv:2606.03598 (2026) [Paper](https://arxiv.org/abs/2606.03598)
