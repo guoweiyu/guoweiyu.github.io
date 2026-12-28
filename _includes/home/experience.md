@@ -25,6 +25,14 @@
 </div>
 
 <div class="collab-item">
+  <div class="collab-logo" aria-hidden="true"></div>
+  <div class="collab-body">
+    <span class="collab-role">Industry Postgraduate Supervisor</span>
+    <span class="collab-org">Research Institute of Tsinghua University in Shenzhen<br><span lang="zh">清华大学深圳研究院</span></span>
+  </div>
+</div>
+
+<div class="collab-item">
   <div class="collab-logo"><a href="https://www.jhu.edu/"><img src="/images/logos/jhu.png" alt="Johns Hopkins University"></a></div>
   <div class="collab-body">
     <span class="collab-role">Research Associate</span>

@@ -8,7 +8,7 @@
   </article>
   <article class="teaching-event">
     <time datetime="2026-11">NOV 2026</time>
-    <div><h4>Embodied AI course <span class="event-status">Upcoming</span></h4><p>Invited teaching · Turing Class, Peking University</p></div>
+    <div><h4>Embodied AI course</h4><p>Invited teaching · Turing Class, Peking University</p></div>
   </article>
 </div>
 
