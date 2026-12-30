@@ -8,13 +8,14 @@
 # Site Settings
 title                    : "Weiyu Guo"
 url                      : "https://weiyuguo.com"
-description              : "Weiyu Guo, Principal Investigator (PI), XLab at AI² Robotics. Embodied Foundation Models & Frontier Embodied AI Research. Postdoctoral Fellow at MMLab, CUHK."
+description              : "Weiyu Guo (郭伟钰), Principal Investigator of XLab at AI² Robotics and Postdoctoral Fellow at MMLab, CUHK. Brain-inspired embodied AI and VLA models."
 repository               : "guoweiyu/guoweiyu.github.io"
 google_scholar_stats_use_cdn : false
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
 # SEO Related
+social_image             : "/images/social-card.png" # 1200x630 link preview
 google_site_verification :  fQZQD0EwLaSOrp3EbALt2rjxHEY9pUvWuh1fS96xgNk # get google_site_verification from https://search.google.com/search-console/about
 bing_site_verification   : 56D1B3DBCF345410DA9431AFE01788E7 # get bing_site_verification from https://www.bing.com/webmasters/about
 baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
@@ -126,6 +127,11 @@ defaults:
     values:
       layout: default
       author_profile: true
+  # Forwarding page is noindex, so keep it out of the sitemap
+  - scope:
+      path: "alphavla"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS

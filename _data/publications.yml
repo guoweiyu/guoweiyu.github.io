@@ -261,7 +261,7 @@
   },
   {
     "title": "Context-Enhanced Stereo Transformer.",
-    "authors": "<strong>Weiyu Guo</strong>, Li, Zhaoshuo, Yang, Yongkui, Wang, Zheng, Taylor, Russell H, Unberath, Mathias, Yuille, Alan, Li, Yingwei",
+    "authors": "<strong>Weiyu Guo</strong>, Zhaoshuo Li, Yongkui Yang, Zheng Wang, Russell H Taylor, Mathias Unberath, Alan Yuille, and Yingwei Li",
     "image": "/images/ECCV2022.png",
     "venue": "ECCV · 2022",
     "topic": "perception",
@@ -276,7 +276,7 @@
   },
   {
     "title": "Long exposure convolutional memory network for accurate estimation of finger kinematics from surface electromyographic signals.",
-    "authors": "<strong>Weiyu Guo</strong>, Ma, Chenfei, Wang, Zheng, Zhang, Hang, Farina, Dario, Jiang, Ning, Lin, Chuang",
+    "authors": "<strong>Weiyu Guo</strong>, Chenfei Ma, Zheng Wang, Hang Zhang, Dario Farina, Ning Jiang, and Chuang Lin",
     "image": "/images/NI_DM_compressed.gif",
     "venue": "JNE · 2021",
     "topic": "neural",
@@ -286,7 +286,7 @@
   },
   {
     "title": "Multi-attention feature fusion network for accurate estimation of finger kinematics from surface electromyographic signals.",
-    "authors": "<strong>Weiyu Guo</strong>, Jiang, Ning, Farina, Dario, Su, Jingyong, Wang, Zheng, Lin, Chuang, Xiong, Hui",
+    "authors": "<strong>Weiyu Guo</strong>, Ning Jiang, Dario Farina, Jingyong Su, Zheng Wang, Chuang Lin, and Hui Xiong",
     "image": "/images/THMS2023.png",
     "venue": "THMS · 2023",
     "topic": "neural",

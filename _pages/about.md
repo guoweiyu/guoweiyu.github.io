@@ -1,8 +1,8 @@
 ---
 layout: home
 permalink: /
-title: "Weiyu Guo | Brain-Inspired Embodied Intelligence"
-excerpt: "Research on brain-inspired embodied intelligence, vision-language-action models, neural interfaces, and robotics. Principal Investigator (PI), XLab at AI² Robotics (智平方), leading embodied foundation models and frontier embodied AI research. Postdoctoral Fellow at MMLab, CUHK."
+title: "Weiyu Guo 郭伟钰 | Brain-Inspired Embodied AI & VLA Models"
+description: "Weiyu Guo (郭伟钰) leads embodied foundation models and XLab at AI² Robotics and is a postdoc at MMLab, CUHK. Work includes AlphaBrain 2.0, StarVLA and NeuroVLA."
 author_profile: false
 redirect_from:
   - /about/
@@ -34,13 +34,13 @@ redirect_from:
   <section id="research" class="research-section">
     <div class="section-heading"><h2>Research</h2><p>Perception, memory, and control in the physical world.</p></div>
     <article class="featured-research">
-      <figure class="feature-media"><video class="feature-video" muted loop playsinline controls preload="none" poster="{{ '/assets/media/publications/neurovla-lab-poster.jpg' | relative_url }}" aria-label="NeuroVLA real-robot laboratory demonstration, AlphaBrain scene 3 video 3"><source src="{{ '/assets/media/publications/neurovla-lab-demo.mp4' | relative_url }}" type="video/mp4"><a href="https://www.alphabrain-platform.com/#demos">Watch NeuroVLA on AlphaBrain</a></video></figure>
+      <figure class="feature-media"><video class="feature-video" muted loop playsinline controls preload="none" poster="{{ '/assets/media/publications/alphabrain2-poster.jpg' | relative_url }}" aria-label="AlphaBrain 2.0 introduction film, in Chinese, without sound"><source src="{{ '/assets/media/publications/alphabrain2-intro.mp4' | relative_url }}" type="video/mp4"><a href="https://alphabrain2.ai2robotics.com/">Watch the AlphaBrain 2.0 film</a></video></figure>
       <div class="feature-copy">
         <p class="feature-kicker">Featured research</p>
-        <h3>NeuroVLA</h3>
-        <p>Brain-inspired control that connects semantic planning with fast local feedback.</p>
-        <p class="feature-status">Preprint, 2026</p>
-        <div class="inline-links"><a href="https://arxiv.org/abs/2601.14628" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://github.com/guoweiyu/NeuroVLA" target="_blank" rel="noopener noreferrer">Code ↗</a></div>
+        <h3>AlphaBrain 2.0</h3>
+        <p>A brain-inspired embodied foundation model with ultra-long memory and safe control. Its SynapMem module compresses interaction history into a fixed-size state, so memory cost stays constant at every step.</p>
+        <p class="feature-status">Technical report, 2026 · Project Leader</p>
+        <div class="inline-links"><a href="https://alphabrain2.ai2robotics.com/" target="_blank" rel="noopener noreferrer">Paper ↗</a></div>
       </div>
     </article>
     {% include home/open-source.html %}

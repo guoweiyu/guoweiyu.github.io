@@ -1,0 +1,61 @@
+{% assign home_url = site.url | append: "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ home_url }}#website",
+      "url": "{{ home_url }}",
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": { "@id": "{{ home_url }}#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ home_url }}#webpage",
+      "url": "{{ home_url }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "en",
+      "dateModified": "{{ site.time | date_to_xmlschema }}",
+      "isPartOf": { "@id": "{{ home_url }}#website" },
+      "mainEntity": { "@id": "{{ home_url }}#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ home_url }}#person",
+      "name": "Weiyu Guo",
+      "alternateName": ["郭伟钰", "Guo Weiyu"],
+      "url": "{{ home_url }}",
+      "image": "{{ site.author.avatar | prepend: site.url }}",
+      "jobTitle": ["Head of Embodied Foundation Models", "Principal Investigator, XLab", "Postdoctoral Fellow"],
+      "worksFor": { "@type": "Organization", "name": "AI² Robotics", "alternateName": "智平方", "url": "https://www.ai2robotics.com/" },
+      "affiliation": { "@type": "Organization", "name": "Multimedia Laboratory (MMLab), The Chinese University of Hong Kong", "url": "https://mmlab.ie.cuhk.edu.hk/" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "The Hong Kong University of Science and Technology (Guangzhou)" },
+        { "@type": "CollegeOrUniversity", "name": "University of Chinese Academy of Sciences" },
+        { "@type": "CollegeOrUniversity", "name": "Dalian University of Technology" }
+      ],
+      "knowsAbout": ["Embodied AI", "Vision-Language-Action models", "Robot manipulation", "Brain-inspired computing", "Spiking neural networks", "Neural interfaces", "Surface electromyography", "Event cameras"],
+      "sameAs": [{{ site.author.googlescholar | jsonify }}, "https://github.com/{{ site.author.github }}"]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "{{ home_url }}#alphabrain2",
+      "url": "https://alphabrain2.ai2robotics.com/",
+      "name": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+      "datePublished": "2026-12-28",
+      "author": { "@type": "Organization", "name": "AI² Robotics XLab Team" },
+      "contributor": { "@id": "{{ home_url }}#person" }
+    }{% for paper in site.data.publications %}{% assign authors = paper.authors | strip_html | replace: ", and ", ", " | replace: " and ", ", " | split: ", " %},
+    {
+      "@type": "ScholarlyArticle",
+      "name": {{ paper.title | strip_html | jsonify }},
+      {% if paper.links.size > 0 %}"url": {{ paper.links[0].url | jsonify }},{% endif %}
+      "author": [{% for name in authors %}{% assign author = name | strip %}{% if author == "Weiyu Guo" %}{ "@id": "{{ home_url }}#person" }{% else %}{ "@type": "Person", "name": {{ author | jsonify }} }{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    }{% endfor %}
+  ]
+}
+</script>
